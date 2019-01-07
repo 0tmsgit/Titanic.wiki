@@ -4,7 +4,8 @@ Els components del Grup:
 1. Tomas Aragones Mercade
 
 Index de documents: 
--PAC 3: conte la resposta a les preguntes realitzades. 
+
+-PAC 3 TOMAS ARAGONES MERCADE: conte la resposta a les preguntes realitzades. 
 
 -Codi: Fitxer que conte el codi de R utilitzat per l’exercici. 
 
